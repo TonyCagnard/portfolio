@@ -1,3 +1,4 @@
+
 :root {
     --primary-color: #27ae60; /* Vert principal : un peu plus profond et élégant */
     --orange-color: #e67e22; /* Orange doux et moderne pour "en dev" */
@@ -2883,6 +2884,32 @@ certif-title p {
 
 .stack-category:hover::after {
     transform: rotate(45deg) translateX(100%);
+}
+
+/* Theme-aware Unreal Engine logo */
+.tech-logo .unreal-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    transition: opacity 0.3s ease;
+}
+
+/* Light theme: use black logo */
+.tech-logo .unreal-logo.light {
+    display: block;
+}
+
+.tech-logo .unreal-logo.dark {
+    display: none;
+}
+
+/* Dark theme: use white logo */
+[data-theme="dark"] .tech-logo .unreal-logo.light {
+    display: none;
+}
+
+[data-theme="dark"] .tech-logo .unreal-logo.dark {
+    display: block;
 }
 
 /* Responsive pour la section Stack Technique */
